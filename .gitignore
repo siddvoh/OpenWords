@@ -1,0 +1,25 @@
+.DS_Store
+.build/
+.swiftpm/
+xcuserdata/
+DerivedData/
+dist/
+
+# Local runtime data
+logs/
+*.log
+*.pid
+*.wav
+*.aiff
+*.caf
+*.m4a
+
+# Local config and secrets
+.env
+.env.*
+!.env.example
+
+# Editor files
+.idea/
+.vscode/
+*.swp

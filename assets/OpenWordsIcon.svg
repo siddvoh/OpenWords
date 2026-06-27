@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024" role="img" aria-label="OpenWords app icon (dark)">
+  <defs>
+    <linearGradient id="bgD" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2A2733"></stop>
+      <stop offset="1" stop-color="#15131A"></stop>
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="1024" height="1024" rx="230" ry="230" fill="url(#bgD)"></rect>
+  <rect x="0" y="0" width="1024" height="1024" rx="230" ry="230" fill="none" stroke="rgba(255,255,255,0.10)" stroke-width="2"></rect>
+  <g transform="translate(167 167) scale(5.75)">
+    <g stroke="#FF7A6B" fill="none" stroke-linecap="round" stroke-width="10">
+      <path d="M 38 32 Q 60 60 38 88"></path>
+      <path d="M 56 22 Q 90 60 56 98" opacity="0.75"></path>
+      <path d="M 74 12 Q 120 60 74 108" opacity="0.45"></path>
+    </g>
+    <circle cx="24" cy="60" r="10" fill="#FF7A6B"></circle>
+  </g>
+</svg>
